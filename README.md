@@ -1,8 +1,8 @@
 # Gabriel Alcedo Ascencios
 
-**Network intelligence & telecom analytics · San Francisco Bay Area**
+**Network strategist · Network intelligence & telecom analytics · San Francisco Bay Area**
 
-I turn network, market and performance data into decisions that improve connectivity. 15+ years across **Meta (Network Intelligence)**, **T-Mobile** and **Huawei**, working with carriers in 16+ countries across the Americas, the Middle East and Asia. I've led network intelligence work remotely for operators across the Americas.
+I turn network, market and performance data into decisions that improve connectivity. 15+ years across **Meta (Network Intelligence)**, **T-Mobile** and **Huawei**, with multi-vendor network experience across **Huawei, Ericsson and Nokia** equipment, working with carriers in 16+ countries across the Americas, the Middle East and Asia. I've led network intelligence work remotely for operators across the Americas.
 
 🌐 [gabrielalcedo.com](https://gabrielalcedo.com) · 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-alcedo) · ✉️ contact@gabrielalcedo.com
 
@@ -24,7 +24,7 @@ I turn network, market and performance data into decisions that improve connecti
 
 ## Focus areas
 
-Network intelligence · Telecom & network analytics · Network strategy · Capacity planning · Fiber and dark fiber · Satellite & direct-to-cell · Carrier partnerships · Causal inference · SQL · Python · LTE/5G
+Network strategy · Network intelligence · Telecom & network analytics · Connectivity · Partnerships · Multi-vendor RAN (Huawei, Ericsson, Nokia) · Capacity planning · Fiber and dark fiber · Satellite & direct-to-cell · Causal inference · SQL · Python · LTE/5G
 
 ## How I work
 
