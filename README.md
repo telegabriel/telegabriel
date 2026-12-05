@@ -1,16 +1,38 @@
-## Hi there 👋
+# Gabriel Alcedo Ascencios
 
-<!--
-**telegabriel/telegabriel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Network intelligence & telecom analytics · San Francisco Bay Area**
 
-Here are some ideas to get you started:
+I turn network, market and performance data into decisions that improve connectivity. 15+ years across **Meta (Network Intelligence)**, **T-Mobile** and **Huawei**, working with carriers in 16+ countries across the Americas, the Middle East and Asia. I've led network intelligence work remotely for operators across the Americas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 [gabrielalcedo.com](https://gabrielalcedo.com) · 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-alcedo) · ✉️ contact@gabrielalcedo.com
+
+## Selected results
+
+- **$10M+** in network investment guided by my analysis for carriers across the Americas
+- **5,000+ km** of fiber routes planned for TIM Brasil and Claro Colombia
+- **30%** improvement in network accessibility, measured with A/B testing and causal inference
+- **7,000** newly released sites validated for AT&T Mexico
+- Stadium and event capacity planning with Verizon, T-Mobile and AT&T for the NFL and the 2026 World Cup
+
+## Open-data projects
+
+| Project | What it shows | Links |
+|---|---|---|
+| [urban-5g-gap-americas](https://github.com/telegabriel/urban-5g-gap-americas) | Same-city mobile vs home broadband speeds in 12 metros across 6 Americas markets, with 5G availability and the leading operator per market | [Write-up](https://gabrielalcedo.com/library/urban-5g-gap-americas) · [Interactive](https://telegabriel.github.io/urban-5g-gap-americas/) |
+| [direct-to-cell-explained](https://github.com/telegabriel/direct-to-cell-explained) | How satellite direct-to-cell works, who it serves, market growth, and where mobile operators make money | [Write-up](https://gabrielalcedo.com/library/direct-to-cell-explained) · [Interactive](https://telegabriel.github.io/direct-to-cell-explained/) |
+| [telecom-project-template](https://github.com/telegabriel/telecom-project-template) | Template for open, reproducible telecom analytics projects: CSV data, build script, interactive page and embed | [Live demo](https://telegabriel.github.io/telecom-project-template/) |
+
+## Focus areas
+
+Network intelligence · Telecom & network analytics · Network strategy · Capacity planning · Fiber and dark fiber · Satellite & direct-to-cell · Carrier partnerships · Causal inference · SQL · Python · LTE/5G
+
+## How I work
+
+1. **Start with the problem.** Agree on the decision the analysis must support before any model.
+2. **Make the reasoning visible.** Show the options, the trade-offs and why one wins.
+3. **Test against evidence.** Compare upgraded sites to similar ones to prove what actually changed.
+4. **Learn, then refine.** Compare forecast vs. actual after each rollout and tune the model.
+
+## Now
+
+Open to conversations and collaborations in network intelligence, telecom analytics, network strategy and data science. English · Spanish · Portuguese.
