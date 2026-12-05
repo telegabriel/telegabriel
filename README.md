@@ -24,7 +24,7 @@ I turn network, market and performance data into decisions that improve connecti
 
 ## Focus areas
 
-Network strategy · Network intelligence · Telecom & network analytics · Connectivity · Partnerships · Multi-vendor RAN (Huawei, Ericsson, Nokia) · Capacity planning · Fiber and dark fiber · Satellite & direct-to-cell · Causal inference · SQL · Python · LTE/5G
+Network strategy · Network intelligence · Telecom & network analytics · Connectivity · Partnerships · Multi-vendor networks (Huawei, Ericsson, Nokia) · Capacity planning · Fiber and dark fiber · Satellite & direct-to-cell · Causal inference · SQL · Python · LTE/5G
 
 ## How I work
 
