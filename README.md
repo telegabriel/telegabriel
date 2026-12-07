@@ -6,6 +6,11 @@ I turn network, market and performance data into decisions that improve connecti
 
 🌐 [gabrielalcedo.com](https://gabrielalcedo.com) · 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-alcedo) · ✉️ contact@gabrielalcedo.com
 
+## Now building: [Sigrivo.ai](https://sigrivo.ai)
+
+**Founder & CEO.** Americas network intelligence insights for operations teams and large telco groups, starting with Tier 1 carriers. *In development.*
+Sigrivo stands for **Signal · Reasoning · Intelligence · Value · Outcomes**.
+
 ## Selected results
 
 - **$10M+** in network investment guided by my analysis for carriers across the Americas
@@ -18,6 +23,7 @@ I turn network, market and performance data into decisions that improve connecti
 
 | Project | What it shows | Links |
 |---|---|---|
+| [ai-observability-telco-agents](https://github.com/telegabriel/ai-observability-telco-agents) | When AI agents run network operations: telecom knowledge vs 5G troubleshooting across 85 models on the GSMA Open Telco leaderboard, plus observability signals and a break-even calculator | [Write-up](https://gabrielalcedo.com/library/ai-observability-telco-agents) · [Interactive](https://telegabriel.github.io/ai-observability-telco-agents/) |
 | [urban-5g-gap-americas](https://github.com/telegabriel/urban-5g-gap-americas) | Same-city mobile vs home broadband speeds in 12 metros across 6 Americas markets, with 5G availability and the leading operator per market | [Write-up](https://gabrielalcedo.com/library/urban-5g-gap-americas) · [Interactive](https://telegabriel.github.io/urban-5g-gap-americas/) |
 | [direct-to-cell-explained](https://github.com/telegabriel/direct-to-cell-explained) | How satellite direct-to-cell works, who it serves, market growth, and where mobile operators make money | [Write-up](https://gabrielalcedo.com/library/direct-to-cell-explained) · [Interactive](https://telegabriel.github.io/direct-to-cell-explained/) |
 | [telecom-project-template](https://github.com/telegabriel/telecom-project-template) | Template for open, reproducible telecom analytics projects: CSV data, build script, interactive page and embed | [Live demo](https://telegabriel.github.io/telecom-project-template/) |
